@@ -93,6 +93,7 @@
   "overrides": {
     "axios": "^1.20.0",
     "brace-expansion@5.0.9": "5.0.12",
+    "cross-spawn": "^7.1.2",
     "js-yaml": "^4.3.2",
     "minimatch": "^11.0.1",
     "qs": "^6.16.0",
