@@ -55,7 +55,7 @@
     "@nx/vitest": "24.1.0",
     "@nx/web": "24.1.0",
     "@nx/workspace": "24.1.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@rolldown/plugin-babel": "^0.3.2",
     "@schematics/angular": "22.3.0",
     "@swc-node/register": "1.12.1",
