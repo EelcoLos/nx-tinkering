@@ -80,7 +80,7 @@
     "eslint-plugin-import-x": "^4.19.0",
     "eslint-plugin-playwright": "^2.12.2",
     "jiti": "2.7.0",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "nx": "24.1.1",
     "orval": "^8.51.0",
     "prettier": "^3.10.2",
