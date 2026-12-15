@@ -95,7 +95,7 @@
     "brace-expansion@5.0.9": "5.0.12",
     "cross-spawn": "^7.1.2",
     "js-yaml": "^4.3.2",
-    "minimatch": "^11.0.1",
+    "minimatch": "^11.0.7",
     "qs": "^6.16.0",
     "smol-toml": "^1.9.0",
     "undici": "^7.29.1",
@@ -104,11 +104,11 @@
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
-    "@swc/core@1.16.22": true,
+    "@swc/core@1.16.30": true,
     "esbuild@0.28.2": true,
-    "lmdb@3.5.6": true,
-    "msgpackr-extract@3.0.4": true,
-    "nx@24.0.5": true,
+    "lmdb@3.5.9": true,
+    "msgpackr-extract@3.0.7": true,
+    "nx@24.1.1": true,
     "oxc-resolver@11.6.1": true,
     "unrs-resolver@1.12.2": true
   }
