@@ -22,7 +22,7 @@
     "@x402/fetch": "^2.35.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-redux": "9.3.1",
+    "react-redux": "9.3.3",
     "react-router": "8.5.5",
     "rxjs": "~7.8.2",
     "tslib": "^2.9.1",
