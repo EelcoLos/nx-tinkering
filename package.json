@@ -1,6 +1,6 @@
 {
   "name": "nx-tinkering",
-  "version": "24.1.1",
+  "version": "24.2.1",
   "license": "MIT",
   "scripts": {
     "format:write": "nx format:write --base=origin/main && dotnet format nx-tinker.slnx",
@@ -104,11 +104,11 @@
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
-    "@swc/core@1.16.30": true,
+    "@swc/core@1.16.31": true,
     "esbuild@0.28.2": true,
     "lmdb@3.5.9": true,
     "msgpackr-extract@3.0.7": true,
-    "nx@24.1.1": true,
+    "nx@24.2.1": true,
     "oxc-resolver@11.6.1": true,
     "unrs-resolver@1.12.2": true
   }
